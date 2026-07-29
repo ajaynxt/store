@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Maison Aarya | Fashion, Jewellery & Lifestyle Store</title>
+  <meta name="description" content="A premium photo-first ecommerce concept with collections, wishlist, cart and WhatsApp checkout.">
+  <meta name="keywords" content="ecommerce website, fashion store website, jewellery store website, D2C website, AJAYNXT">
+  <meta name="author" content="AJAYNXT">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#120f0e">
+  <link rel="canonical" href="https://store.ajaynxt.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Maison Aarya">
+  <meta property="og:description" content="Fashion, jewellery and lifestyle pieces in one premium store.">
+  <meta property="og:url" content="https://store.ajaynxt.com/">
+  <meta property="og:image" content="https://images.pexels.com/photos/985635/pexels-photo-985635.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"WebSite",
+        "@id":"https://store.ajaynxt.com/#website",
+        "url":"https://store.ajaynxt.com/",
+        "name":"Maison Aarya",
+        "publisher":{"@id":"https://store.ajaynxt.com/#store"}
+      },
+      {
+        "@type":"Store",
+        "@id":"https://store.ajaynxt.com/#store",
+        "name":"Maison Aarya",
+        "url":"https://store.ajaynxt.com/",
+        "telephone":"+91-99295-62585",
+        "priceRange":"₹₹",
+        "areaServed":"India",
+        "knowsAbout":["Fashion","Jewellery","Accessories","Home and lifestyle products","Gifts"]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="offer-bar">
+  <div class="shell"><span>Concept Store · Replace with verified offer terms</span><button id="offerClose" aria-label="Close offer">×</button></div>
+</div>
+
+<header class="site-header">
+  <div class="shell nav">
+    <a class="brand" href="#home" aria-label="Maison Aarya home">
+      <span class="brand-mark">M</span>
+      <span><strong>MAISON AARYA</strong><small>FASHION · JEWELLERY · LIVING</small></span>
+    </a>
+    <button class="menu-button" id="menuButton" aria-expanded="false">Menu</button>
+    <nav id="navLinks">
+      <a href="#shop">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#story">Story</a>
+      <a href="#shipping">Shipping</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="wishlistButton" aria-label="Open wishlist">Wishlist <b id="wishlistCount">0</b></button>
+      <button id="cartButton" aria-label="Open cart">Cart <b id="cartCount">0</b></button>
+    </div>
+  </div>
+</header>
+
+<aside class="customizer">
+  <button class="customizer-toggle" id="customizerToggle">Customize</button>
+  <div class="customizer-panel" id="customizerPanel">
+    <section><h3>Hero Styles</h3><div class="style-list" id="styleList"></div></section>
+    <section>
+      <h3>Color Library</h3>
+      <input id="colorSearch" type="search" placeholder="Search color or enter #HEX">
+      <div class="color-list" id="colorList"></div>
+      <div class="control-grid"><input id="colorPicker" type="color" value="#c07d52"><button id="lockColor">Lock Color</button></div>
+    </section>
+    <section><h3>Text Library</h3><div class="text-list" id="textList"></div><button class="wide-control" id="lockText">Lock Text</button></section>
+    <section>
+      <h3>Font Library</h3>
+      <input id="fontSearch" type="search" placeholder="Search font">
+      <select id="fontSelect">
+        <option value="Inter, Arial, sans-serif">Inter</option>
+        <option value="Manrope, Arial, sans-serif">Manrope</option>
+        <option value="Georgia, serif">Georgia</option>
+        <option value="'Times New Roman', serif">Times New Roman</option>
+        <option value="'Trebuchet MS', Arial, sans-serif">Trebuchet</option>
+        <option value="Arial, sans-serif">Arial</option>
+      </select>
+      <button class="wide-control" id="lockFont">Lock Font</button>
+    </section>
+    <section class="control-grid"><button id="themeToggle">Light Mode</button><button id="autoToggle">Pause Auto</button></section>
+  </div>
+</aside>
+
+<main id="main">
+  <section class="hero hero-01" id="home">
+    <div class="hero-image" id="heroImage"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content shell">
+      <div class="hero-copy">
+        <span class="eyebrow" id="heroKicker">New Collection · Limited Edit</span>
+        <h1 id="heroTitle">Made to Be Worn Your Way.</h1>
+        <p id="heroText">Considered pieces for everyday expression.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#shop">Shop New Arrivals</a>
+          <a class="button outline" href="#collections">Explore Collections</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-style-bar">
+      <button id="previousStyle" aria-label="Previous hero">‹</button>
+      <div id="styleDots"></div>
+      <button id="nextStyle" aria-label="Next hero">›</button>
+      <span id="styleName">01 · Editorial Fashion</span>
+    </div>
+  </section>
+
+  <section class="shop-strip">
+    <div class="shell"><span>Free shipping threshold</span><span>Secure payment integration ready</span><span>Clear returns policy</span><span>WhatsApp ordering</span></div>
+  </section>
+
+  <section class="section shell" id="shop">
+    <div class="section-heading reveal">
+      <div><span class="eyebrow">Shop</span><h2>Find the right piece faster</h2></div>
+      <p>Search, category, price and sort controls sit above the catalog instead of inside the hero.</p>
+    </div>
+
+    <div class="catalog-controls reveal">
+      <input id="productSearch" type="search" placeholder="Search products">
+      <select id="categoryFilter"><option value="All">All Categories</option><option>Fashion</option><option>Jewellery</option><option>Accessories</option><option>Living</option><option>Gifts</option></select>
+      <select id="priceFilter"><option value="All">Any Price</option><option value="1500">Under ₹1,500</option><option value="3000">₹1,500–₹3,000</option><option value="6000">₹3,000–₹6,000</option><option value="999999">₹6,000+</option></select>
+      <select id="sortProducts"><option value="featured">Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="name">Name</option></select>
+    </div>
+
+    <div class="result-bar reveal"><span id="productCount">12 products</span><button id="clearProductFilters">Clear Filters</button></div>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <section class="section collections-section" id="collections">
+    <div class="shell">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">Collections</span><h2>Shop by mood, material and moment</h2></div>
+      </div>
+      <div class="collection-grid">
+        <a class="collection-card c1 reveal" href="#shop"><span>Soft Tailoring</span></a>
+        <a class="collection-card c2 reveal" href="#shop"><span>Modern Jewellery</span></a>
+        <a class="collection-card c3 reveal" href="#shop"><span>Everyday Accessories</span></a>
+        <a class="collection-card c4 reveal" href="#shop"><span>Home & Gifting</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section story-section" id="story">
+    <div class="shell story-grid">
+      <div class="story-image reveal"></div>
+      <div class="reveal">
+        <span class="eyebrow">Brand Story</span>
+        <h2>Thoughtful pieces, clearly presented</h2>
+        <p>A real store should explain materials, sizing, care, sourcing and delivery without hiding important details behind decorative language.</p>
+        <div class="story-points"><span>Material details</span><span>Care instructions</span><span>Size guidance</span><span>Dispatch timeline</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section size-section">
+    <div class="shell size-grid">
+      <div class="reveal">
+        <span class="eyebrow">Size Guide</span>
+        <h2>Choose with fewer returns</h2>
+        <p>Use garment measurements and fit notes, not only generic S, M and L labels.</p>
+        <div class="size-tabs" id="sizeTabs"></div>
+      </div>
+      <div class="size-table-wrap reveal">
+        <table>
+          <thead><tr><th>Size</th><th>Bust</th><th>Waist</th><th>Hip</th></tr></thead>
+          <tbody id="sizeTable"></tbody>
+        </table>
+        <p id="sizeNote"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section shipping-section" id="shipping">
+    <div class="shell">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">Shipping & Returns</span><h2>Important terms before checkout</h2></div>
+        <p>Replace every concept term with the client’s actual courier, dispatch, return and refund policy.</p>
+      </div>
+      <div class="policy-grid">
+        <article class="reveal"><b>01</b><h3>Dispatch</h3><p>Show order processing time separately from courier transit time.</p></article>
+        <article class="reveal"><b>02</b><h3>Delivery</h3><p>Explain serviceable locations, tracking and delivery attempts.</p></article>
+        <article class="reveal"><b>03</b><h3>Returns</h3><p>State return window, condition requirements and exclusions.</p></article>
+        <article class="reveal"><b>04</b><h3>Refunds</h3><p>Explain approval, refund method and expected processing time.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section review-section">
+    <div class="shell">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">Customer Notes</span><h2>Use genuine reviews with permission</h2></div>
+        <p>These are clearly marked illustrative and should be replaced with verified feedback.</p>
+      </div>
+      <div class="review-grid">
+        <article class="reveal"><p>“The product page explained the size and fabric clearly.”</p><span>Illustrative review</span></article>
+        <article class="reveal"><p>“WhatsApp ordering made the final questions easy.”</p><span>Illustrative review</span></article>
+        <article class="reveal"><p>“Delivery expectations were visible before checkout.”</p><span>Illustrative review</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="shell contact-grid">
+      <div class="reveal">
+        <span class="eyebrow">Built by AJAYNXT</span>
+        <h2>Turn product discovery into completed orders</h2>
+        <p>This concept combines a photo-first storefront with practical search, wishlist, cart and WhatsApp checkout.</p>
+        <div class="contact-points"><span>D2C store websites</span><span>Fashion and jewellery stores</span><span>Lifestyle and gift stores</span></div>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <label>Name<input name="name" required></label>
+        <label>Brand / Store<input name="brand"></label>
+        <label>Phone / WhatsApp<input name="phone" inputmode="tel" required></label>
+        <label>Store Type<select name="type"><option>Fashion</option><option>Jewellery</option><option>Lifestyle</option><option>Gifts</option><option>Multi-category</option></select></label>
+        <label class="full">Requirement<textarea name="message" rows="5"></textarea></label>
+        <button class="button primary full" type="submit">Send Website Enquiry</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="shell footer-grid">
+    <div><a class="brand" href="#home"><span class="brand-mark">M</span><span><strong>MAISON AARYA</strong><small>FASHION · JEWELLERY · LIVING</small></span></a><p>Photo-first ecommerce concept by AJAYNXT.</p></div>
+    <div><strong>Explore</strong><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#shipping">Shipping</a></div>
+    <div><strong>AJAYNXT</strong><a href="https://ajaynxt.com">ajaynxt.com</a><a href="tel:+919929562585">+91 99295 62585</a></div>
+  </div>
+  <div class="shell footer-bottom">Concept content only. Replace products, prices, inventory, offers, policies and reviews with verified client information.</div>
+</footer>
+
+<div class="mobile-actions">
+  <a href="#shop">Shop</a>
+  <button id="mobileWishlist">Wishlist <b id="mobileWishlistCount">0</b></button>
+  <button id="mobileCart">Cart <b id="mobileCartCount">0</b></button>
+  <a href="https://wa.me/919929562585">WhatsApp</a>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+<aside class="drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="drawer-header"><h2>Your Cart</h2><button data-close-drawer>×</button></div>
+  <div id="cartItems"></div>
+  <div class="coupon-row"><input id="couponInput" placeholder="Coupon code"><button id="applyCoupon">Apply</button></div>
+  <p id="couponMessage"></p>
+  <div class="cart-summary">
+    <span>Subtotal <b id="cartSubtotal">₹0</b></span>
+    <span>Discount <b id="cartDiscount">₹0</b></span>
+    <strong>Total <b id="cartTotal">₹0</b></strong>
+  </div>
+  <button class="button primary full" id="whatsappCheckout">Checkout on WhatsApp</button>
+</aside>
+
+<aside class="drawer" id="wishlistDrawer" aria-label="Wishlist">
+  <div class="drawer-header"><h2>Your Wishlist</h2><button data-close-drawer>×</button></div>
+  <div id="wishlistItems"></div>
+</aside>
+
+<div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="quickViewTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="quickViewClose">×</button>
+    <div class="quick-image" id="quickImage"></div>
+    <div class="quick-copy">
+      <span class="eyebrow" id="quickCategory"></span>
+      <h2 id="quickViewTitle"></h2>
+      <p id="quickDescription"></p>
+      <strong id="quickPrice"></strong>
+      <label>Size / Option<select id="quickOption"></select></label>
+      <label>Quantity<input id="quickQuantity" type="number" min="1" value="1"></label>
+      <div class="quick-actions"><button class="button primary" id="quickAddCart">Add to Cart</button><button class="button secondary" id="quickAddWishlist">Save</button></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

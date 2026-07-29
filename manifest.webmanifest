@@ -1,0 +1,9 @@
+{
+  "name": "Maison Aarya",
+  "short_name": "Aarya",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#120f0e",
+  "theme_color": "#c07d52",
+  "description": "Fashion, jewellery and lifestyle ecommerce concept."
+}
