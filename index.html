@@ -3,50 +3,200 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Maison Aarya | Fashion, Jewellery & Lifestyle Store</title>
-  <meta name="description" content="A premium photo-first ecommerce concept with collections, wishlist, cart and WhatsApp checkout.">
+  <title>Maison Aarya | Fictional Ecommerce Website Concept by AJAYNXT</title>
+  <meta name="description" content="Maison Aarya is a fictional fashion, jewellery and lifestyle ecommerce website concept designed and developed by AJAYNXT. Not a real online store, product seller, inventory system or checkout service. Official AJAYNXT contact: +91 99295 62585, Instagram @ajay_nxt_.">
   <meta name="keywords" content="ecommerce website, fashion store website, jewellery store website, D2C website, AJAYNXT">
-  <meta name="author" content="AJAYNXT">
-  <meta name="robots" content="index, follow">
+  <meta name="author" content="Ajay Saini">
+  <meta name="creator" content="AJAYNXT">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#120f0e">
   <link rel="canonical" href="https://store.ajaynxt.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Maison Aarya">
-  <meta property="og:description" content="Fashion, jewellery and lifestyle pieces in one premium store.">
+  <meta property="og:title" content="Maison Aarya | Fictional Ecommerce Website Concept by AJAYNXT">
+  <meta property="og:description" content="A fictional fashion, jewellery, wishlist, cart and WhatsApp-checkout website concept created by AJAYNXT.">
   <meta property="og:url" content="https://store.ajaynxt.com/">
+  <meta property="og:site_name" content="AJAYNXT · Maison Aarya Demo">
   <meta property="og:image" content="https://images.pexels.com/photos/985635/pexels-photo-985635.jpeg">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Maison Aarya | AJAYNXT Ecommerce Demo">
+  <meta name="twitter:description" content="A fictional fashion and lifestyle store website concept designed by AJAYNXT.">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@graph":[
-      {
-        "@type":"WebSite",
-        "@id":"https://store.ajaynxt.com/#website",
-        "url":"https://store.ajaynxt.com/",
-        "name":"Maison Aarya",
-        "publisher":{"@id":"https://store.ajaynxt.com/#store"}
-      },
-      {
-        "@type":"Store",
-        "@id":"https://store.ajaynxt.com/#store",
-        "name":"Maison Aarya",
-        "url":"https://store.ajaynxt.com/",
-        "telephone":"+91-99295-62585",
-        "priceRange":"₹₹",
-        "areaServed":"India",
-        "knowsAbout":["Fashion","Jewellery","Accessories","Home and lifestyle products","Gifts"]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ajaynxt.com/#organization",
+      "name": "AJAYNXT",
+      "alternateName": "AJAY NXT",
+      "url": "https://ajaynxt.com/",
+      "telephone": "+91-99295-62585",
+      "email": "ajayx3neha@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/ajay_nxt_/"
+      ],
+      "founder": {
+        "@id": "https://ajaynxt.com/#ajay-saini"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ajaynxt.com/#ajay-saini",
+      "name": "Ajay Saini",
+      "url": "https://ajaynxt.com/",
+      "jobTitle": "Website Designer and Developer",
+      "telephone": "+91-99295-62585",
+      "email": "ajayx3neha@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/ajay_nxt_/"
+      ],
+      "worksFor": {
+        "@id": "https://ajaynxt.com/#organization"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://store.ajaynxt.com/#website",
+      "url": "https://store.ajaynxt.com/",
+      "name": "Maison Aarya",
+      "description": "A fictional ecommerce website portfolio concept created by AJAYNXT.",
+      "creator": {
+        "@id": "https://ajaynxt.com/#ajay-saini"
+      },
+      "publisher": {
+        "@id": "https://ajaynxt.com/#organization"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://store.ajaynxt.com/#creativework",
+      "name": "Maison Aarya Ecommerce Website Concept",
+      "url": "https://store.ajaynxt.com/",
+      "description": "A fictional fashion, jewellery, lifestyle, catalog, wishlist, cart, coupon and WhatsApp checkout website concept designed and developed by AJAYNXT for portfolio demonstration.",
+      "genre": "Ecommerce web design",
+      "creator": {
+        "@id": "https://ajaynxt.com/#ajay-saini"
+      },
+      "publisher": {
+        "@id": "https://ajaynxt.com/#organization"
+      }
+    }
+  ]
+}
   </script>
+
+  <style id="ajaynxt-store-demo-styles">
+    .ajaynxt-demo-notice{
+      position:fixed;
+      inset:0 0 auto 0;
+      z-index:10000;
+      min-height:34px;
+      padding:8px 18px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      background:rgba(18,13,12,.97);
+      border-bottom:1px solid rgba(192,125,82,.42);
+      color:rgba(255,255,255,.75);
+      font-family:Inter,Arial,sans-serif;
+      font-size:10px;
+      font-weight:600;
+      letter-spacing:.11em;
+      text-align:center;
+      text-transform:uppercase;
+      backdrop-filter:blur(14px);
+      -webkit-backdrop-filter:blur(14px);
+    }
+    .ajaynxt-demo-notice a{
+      color:var(--accent,#c07d52);
+      font-weight:900;
+      text-decoration:none;
+      letter-spacing:.14em;
+    }
+    .ajaynxt-demo-notice a:hover{color:#fff}
+    .ajaynxt-demo-notice i{
+      width:3px;
+      height:3px;
+      flex:0 0 auto;
+      border-radius:50%;
+      background:var(--accent,#c07d52);
+    }
+    .ajaynxt-demo-notice strong{
+      color:rgba(255,255,255,.95);
+      font-size:9px;
+      font-weight:600;
+    }
+    body{padding-top:34px}
+    .site-header{top:34px!important}
+    .offer-bar{position:relative!important;top:auto!important}
+    .demo-identity-note{
+      margin-top:18px;
+      padding:13px 15px;
+      border-left:3px solid var(--accent,#c07d52);
+      border-radius:0 12px 12px 0;
+      background:rgba(192,125,82,.09);
+      color:inherit;
+      font-size:12px;
+      line-height:1.6;
+    }
+    .official-ajaynxt-links{
+      display:flex;
+      flex-wrap:wrap;
+      gap:9px;
+      margin-top:20px;
+    }
+    .official-ajaynxt-links a{
+      display:inline-flex;
+      align-items:center;
+      min-height:40px;
+      padding:9px 13px;
+      border:1px solid rgba(255,255,255,.16);
+      border-radius:999px;
+      color:inherit;
+      text-decoration:none;
+      font-size:11px;
+      font-weight:800;
+    }
+    .official-ajaynxt-links a:hover{
+      border-color:var(--accent,#c07d52);
+      color:var(--accent,#c07d52);
+    }
+    @media(max-width:700px){
+      .ajaynxt-demo-notice{
+        min-height:42px;
+        padding:7px 10px;
+        gap:5px;
+        flex-wrap:wrap;
+        line-height:1.35;
+        font-size:8px;
+        letter-spacing:.08em;
+      }
+      .ajaynxt-demo-notice strong{
+        width:100%;
+        font-size:7px;
+      }
+      .ajaynxt-demo-notice i{display:none}
+      body{padding-top:42px}
+      .site-header{top:42px!important}
+    }
+  </style>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
+<div class="ajaynxt-demo-notice" role="note" aria-label="Demo website notice">
+  <span>This is a demo website concept by</span>
+  <a href="https://ajaynxt.com/" target="_blank" rel="noopener">AJAYNXT</a>
+  <i aria-hidden="true"></i>
+  <strong>Not a real online store, product seller, inventory system or checkout service</strong>
+</div>
+
+
 <div class="offer-bar">
-  <div class="shell"><span>Concept Store · Replace with verified offer terms</span><button id="offerClose" aria-label="Close offer">×</button></div>
+  <div class="shell"><span>Illustrative catalog · Products, inventory, offers and checkout are not live</span><button id="offerClose" aria-label="Close offer">×</button></div>
 </div>
 
 <header class="site-header">
@@ -222,6 +372,16 @@
         <h2>Turn product discovery into completed orders</h2>
         <p>This concept combines a photo-first storefront with practical search, wishlist, cart and WhatsApp checkout.</p>
         <div class="contact-points"><span>D2C store websites</span><span>Fashion and jewellery stores</span><span>Lifestyle and gift stores</span></div>
+        <div class="demo-identity-note">
+          <strong>Demo notice:</strong> Maison Aarya is a fictional portfolio concept. It is not a real online store, product seller, inventory system, payment gateway, shipping service or live checkout platform.
+        </div>
+        <div class="official-ajaynxt-links" aria-label="Official AJAYNXT contact details">
+          <a href="tel:+919929562585">Call · +91 99295 62585</a>
+          <a href="https://wa.me/919929562585" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="mailto:ajayx3neha@gmail.com">Email</a>
+          <a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="me noopener">Instagram · @ajay_nxt_</a>
+        </div>
+
       </div>
       <form class="contact-form reveal" id="contactForm">
         <label>Name<input name="name" required></label>
@@ -239,9 +399,14 @@
   <div class="shell footer-grid">
     <div><a class="brand" href="#home"><span class="brand-mark">M</span><span><strong>MAISON AARYA</strong><small>FASHION · JEWELLERY · LIVING</small></span></a><p>Photo-first ecommerce concept by AJAYNXT.</p></div>
     <div><strong>Explore</strong><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#shipping">Shipping</a></div>
-    <div><strong>AJAYNXT</strong><a href="https://ajaynxt.com">ajaynxt.com</a><a href="tel:+919929562585">+91 99295 62585</a></div>
+    <div><strong>AJAYNXT</strong>
+      <a href="https://ajaynxt.com">ajaynxt.com</a>
+      <a href="tel:+919929562585">+91 99295 62585</a>
+      <a href="mailto:ajayx3neha@gmail.com">ajayx3neha@gmail.com</a>
+      <a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="me noopener">@ajay_nxt_</a>
+    </div>
   </div>
-  <div class="shell footer-bottom">Concept content only. Replace products, prices, inventory, offers, policies and reviews with verified client information.</div>
+  <div class="shell footer-bottom">Fictional concept website only. Not a real online store or checkout service. Replace products, prices, inventory, offers, policies and reviews with verified client information before commercial use.</div>
 </footer>
 
 <div class="mobile-actions">
@@ -263,7 +428,7 @@
     <span>Discount <b id="cartDiscount">₹0</b></span>
     <strong>Total <b id="cartTotal">₹0</b></strong>
   </div>
-  <button class="button primary full" id="whatsappCheckout">Checkout on WhatsApp</button>
+  <button class="button primary full" id="whatsappCheckout">Send Demo Cart Enquiry</button>
 </aside>
 
 <aside class="drawer" id="wishlistDrawer" aria-label="Wishlist">
